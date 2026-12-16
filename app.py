@@ -48,8 +48,6 @@ st.write(f"**Distancia total:** {distancia_total:.2f} km")
 st.write(f"**Combustible consumido:** {litros:.2f} litros")
 
 st.divider()
-st.header("📊 Distribución dos gastos")
-
 gastos = {
     "Combustible": gasto_combustible,
     "Peaxes": peaxe,
