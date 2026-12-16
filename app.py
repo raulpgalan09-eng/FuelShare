@@ -1,4 +1,6 @@
 import streamlit as st
+import pandas as pd
+
 st.title("FuelShare")
 st.write("Calcula los gastos para una travesía en coche")
 st.header("Parámetros")
@@ -54,7 +56,7 @@ gastos = {
     "Aparcamiento": aparcamiento
 }
 
-datos = DataFrame(
+datos = pd.DataFrame(
     {
         "Concepto": list(gastos.keys()),
         "Importe (€)": list(gastos.values())
