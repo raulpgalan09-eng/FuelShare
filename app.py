@@ -47,8 +47,25 @@ with col2:
 st.write(f"**Distancia total:** {distancia_total:.2f} km")
 st.write(f"**Combustible consumido:** {litros:.2f} litros")
 
+st.divider()
+st.header("📊 Distribución dos gastos")
+
 gastos = {
     "Combustible": gasto_combustible,
-    "Peajes": peaje,
-    "Aparcamiento": aparcamiento
+    "Peaxes": peaxe,
+    "Aparcadoiro": aparcamento
 }
+
+datos = pd.DataFrame(
+    {
+        "Concepto": list(gastos.keys()),
+        "Importe (€)": list(gastos.values())
+    }
+)
+
+st.bar_chart(
+    datos,
+    x="Concepto",
+    y="Importe (€)",
+    color="#2E86AB"
+)
