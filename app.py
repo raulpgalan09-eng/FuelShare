@@ -54,7 +54,7 @@ gastos = {
     "Aparcamiento": aparcamiento
 }
 
-datos = pd.DataFrame(
+datos = DataFrame(
     {
         "Concepto": list(gastos.keys()),
         "Importe (€)": list(gastos.values())
