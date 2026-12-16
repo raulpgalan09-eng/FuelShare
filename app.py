@@ -19,7 +19,7 @@ if tipo_viaxe == "Ida e volta":
 else:
     distancia_total = distancia
 
-litros = (distancia_total * consumo) / 100
+litros = distancia_total * consumo
 
 gasto_combustible = litros * combustible
 
