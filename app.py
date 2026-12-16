@@ -50,8 +50,8 @@ st.write(f"**Combustible consumido:** {litros:.2f} litros")
 st.divider()
 gastos = {
     "Combustible": gasto_combustible,
-    "Peaxes": peaxe,
-    "Aparcadoiro": aparcamento
+    "Peajes": peaje,
+    "Aparcamiento": aparcamiento
 }
 
 datos = pd.DataFrame(
